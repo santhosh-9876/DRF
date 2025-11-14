@@ -1,0 +1,15 @@
+# Python virtual environments
+venv/
+*/venv/
+env/
+*/env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Editor files
+.vscode/
+
+# OS junk
+Thumbs.db
